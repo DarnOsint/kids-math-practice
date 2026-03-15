@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Math Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧮 Kids Math Practice 🎯</h1>
+            <p class="subtitle">Fun math for ages 5-12!</p>
+        </header>
+
+        <div class="settings-panel">
+            <div class="setting-group">
+                <label>Operation:</label>
+                <div class="btn-group" id="operationBtns">
+                    <button class="setting-btn active" data-op="+" title="Addition">➕ Add</button>
+                    <button class="setting-btn" data-op="-" title="Subtraction">➖ Sub</button>
+                    <button class="setting-btn" data-op="×" title="Multiplication">✖️ Mul</button>
+                    <button class="setting-btn" data-op="÷" title="Division">➗ Div</button>
+                </div>
+            </div>
+            <div class="setting-group">
+                <label>Difficulty:</label>
+                <div class="btn-group" id="difficultyBtns">
+                    <button class="setting-btn active" data-diff="easy">🟢 Easy</button>
+                    <button class="setting-btn" data-diff="medium">🟡 Medium</button>
+                    <button class="setting-btn" data-diff="hard">🔴 Hard</button>
+                </div>
+            </div>
+            <div class="setting-group timer-group">
+                <label>Timer Mode:</label>
+                <div class="timer-controls">
+                    <button class="setting-btn" id="timerToggle">⏱️ Off</button>
+                    <span class="timer-display" id="timerDisplay">--:--</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scoreboard">
+            <div class="score-item">
+                <span class="score-label">Score</span>
+                <span class="score-value" id="scoreDisplay">0 / 0</span>
+            </div>
+            <div class="score-item streak-item">
+                <span class="score-label">Streak</span>
+                <span class="score-value" id="streakDisplay">🔥 0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">Best Streak</span>
+                <span class="score-value" id="bestStreakDisplay">⭐ 0</span>
+            </div>
+        </div>
+
+        <div class="problem-area" id="problemArea">
+            <div class="problem" id="problem">
+                <span class="num" id="num1">?</span>
+                <span class="operator" id="operator">+</span>
+                <span class="num" id="num2">?</span>
+                <span class="equals">=</span>
+            </div>
+            <div class="answer-section">
+                <input type="number" id="answerInput" class="answer-input" placeholder="?" autocomplete="off" inputmode="numeric">
+                <button class="check-btn" id="checkBtn">Check! ✅</button>
+            </div>
+            <div class="feedback" id="feedback"></div>
+        </div>
+
+        <button class="next-btn" id="nextBtn">Next Problem ➡️</button>
+
+        <div class="emoji-rain" id="emojiRain"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
